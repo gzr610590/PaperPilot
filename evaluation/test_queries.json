@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "query": "Recent advances in LLM reasoning and chain-of-thought prompting",
+    "expected_papers": ["Chain-of-Thought", "Tree of Thoughts", "Self-Consistency"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "q2",
+    "query": "Retrieval-Augmented Generation (RAG) architectures and optimization techniques",
+    "expected_papers": ["RAG", "REALM", "RETRO", "Self-RAG"],
+    "difficulty": "medium"
+  },
+  {
+    "id": "q3",
+    "query": "Multi-agent LLM systems for software engineering tasks",
+    "expected_papers": ["SWE-agent", "MetaGPT", "ChatDev", "AutoGen"],
+    "difficulty": "medium"
+  },
+  {
+    "id": "q4",
+    "query": "Efficient inference techniques for large language models: quantization, pruning, and distillation",
+    "expected_papers": ["GPTQ", "AWQ", "LLM.int8()", "LoRA"],
+    "difficulty": "hard"
+  },
+  {
+    "id": "q5",
+    "query": "Alignment techniques for LLMs: RLHF, DPO, and constitutional AI",
+    "expected_papers": ["InstructGPT", "DPO", "Constitutional AI", "RLAIF"],
+    "difficulty": "hard"
+  }
+]
